@@ -1,9 +1,9 @@
+# Address Map and Geometry
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: Self-Refresh and MC STATUS](self-refresh.md) | [Index](README.md#index) | [Next: The Hardware DFC Engine →](dfc-engine.md)
-
-# Address Map and Geometry
 
 Two different things translate addresses:
 

@@ -1,9 +1,9 @@
+# Glossary
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: Methodology](methodology.md) | [Index](README.md#index) | [Next: System Overview →](system-overview.md)
-
-# Glossary
 
 | Term | Meaning |
 |---|---|

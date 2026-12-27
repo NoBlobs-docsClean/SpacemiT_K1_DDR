@@ -1,9 +1,9 @@
+# One Training Pass
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: The PI Training Engine](pi-training-engine.md) | [Index](README.md#index) | [Next: Write Leveling →](write-leveling.md)
-
-# One Training Pass
 
 A **training pass** centres the data eye for **one** frequency point that is
 already running (`boot_pp`). The boot runs several passes, one per frequency

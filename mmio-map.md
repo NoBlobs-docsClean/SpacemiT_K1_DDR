@@ -1,9 +1,9 @@
+# MMIO Map and Register Index
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: Boot Interface](boot-interface.md) | [Index](README.md#index) | [Next: Clocks, PLLs and the PMU →](clocks-and-pmu.md)
-
-# MMIO Map and Register Index
 
 All registers are 32-bit, little-endian. Addresses in this file use the K1
 values (`ddr = 0xc0000000`); portable code should derive everything from the

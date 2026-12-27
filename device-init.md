@@ -1,9 +1,9 @@
+# Device_Init: MC Programming, JEDEC Power-Up, ZQ and Mode Registers
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: Memory Controller](memory-controller.md) | [Index](README.md#index) | [Next: PHY →](phy.md)
-
-# Device_Init: MC Programming, JEDEC Power-Up, ZQ and Mode Registers
 
 Device_Init brings the controller, the PHY analog and the DRAM dies up **at
 frequency point 0** (≈1200 MT/s). It runs once before the first training pass,

@@ -1,9 +1,9 @@
+# Mode Registers
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: PHY](phy.md) | [Index](README.md#index) | [Next: Self-Refresh and MC STATUS →](self-refresh.md)
-
-# Mode Registers
 
 The MC exposes the DRAM mode registers through the CA_CMD command port
 (`ddr+0x24`) and the MR_DATA result register (`ddr+0x370`). Command-word layout

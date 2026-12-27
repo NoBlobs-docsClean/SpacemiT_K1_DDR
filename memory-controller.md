@@ -1,9 +1,9 @@
+# Memory Controller (MC)
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: Clocks, PLLs and the PMU](clocks-and-pmu.md) | [Index](README.md#index) | [Next: Device_Init →](device-init.md)
-
-# Memory Controller (MC)
 
 Base: `ddr = 0xc0000000`. The MC does **not** compute delays. For the boot it
 is a set of command ports plus configuration storage:

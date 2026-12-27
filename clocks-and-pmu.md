@@ -1,9 +1,9 @@
+# Clocks, PLLs and the PMU
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: MMIO Map and Register Index](mmio-map.md) | [Index](README.md#index) | [Next: Memory Controller →](memory-controller.md)
-
-# Clocks, PLLs and the PMU
 
 The DDR clock is the responsibility of the DDR image. The mainline SPL does not
 program any DDR PLL; it only copies the image to SRAM and calls it. All registers below are

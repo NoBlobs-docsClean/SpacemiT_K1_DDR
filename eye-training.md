@@ -1,9 +1,9 @@
+# Eye Training: Read and Write Vref Sweeps
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: DQS Read Gate](read-gate.md) | [Index](README.md#index) | [Next: CA Training →](ca-training.md)
-
-# Eye Training: Read and Write Vref Sweeps
 
 Both eye-training stages follow the same pattern:
 

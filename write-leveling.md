@@ -1,9 +1,9 @@
+# Write Leveling
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: One Training Pass](training-pass.md) | [Index](README.md#index) | [Next: DQS Read Gate →](read-gate.md)
-
-# Write Leveling
 
 ## Goal
 

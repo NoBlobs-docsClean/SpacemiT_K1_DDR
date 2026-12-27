@@ -1,9 +1,9 @@
+# The Hardware DFC Engine
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: Address Map and Geometry](address-map.md) | [Index](README.md#index) | [Next: The PI Training Engine →](pi-training-engine.md)
-
-# The Hardware DFC Engine
 
 The K1 has two ways of changing the DDR clock:
 

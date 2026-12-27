@@ -1,9 +1,9 @@
+# DQS Read Gate
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: Write Leveling](write-leveling.md) | [Index](README.md#index) | [Next: Eye Training →](eye-training.md)
-
-# DQS Read Gate
 
 ## Goal
 

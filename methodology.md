@@ -1,9 +1,9 @@
+# Methodology
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [Index](README.md#index) | [Next: Glossary →](glossary.md)
-
-# Methodology
 
 ## Clean-room approach
 

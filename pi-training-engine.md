@@ -1,9 +1,9 @@
+# The PI Training Engine
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: The Hardware DFC Engine](dfc-engine.md) | [Index](README.md#index) | [Next: One Training Pass →](training-pass.md)
-
-# The PI Training Engine
 
 The PI is a training sequencer inside the MC. It performs write leveling, DQS
 gate search, read and write eye centring (and CA training) on command, and

@@ -1,9 +1,9 @@
+# The Complete `ddr_init` Sequence
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: CA Training](ca-training.md) | [Index](README.md#index) | [Next: Configurations →](configurations.md)
-
-# The Complete `ddr_init` Sequence
 
 A training pass sees **one** frequency point. Deciding how many passes to run,
 in which order, and what happens between them is the job of `ddr_init`.

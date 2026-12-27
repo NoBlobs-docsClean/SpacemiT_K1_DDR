@@ -1,9 +1,9 @@
+# Self-Refresh and MC STATUS
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: Mode Registers](mode-registers.md) | [Index](README.md#index) | [Next: Address Map and Geometry →](address-map.md)
-
-# Self-Refresh and MC STATUS
 
 Training runs **inside** self-refresh (SR). The PI uses the same CA and DQS
 paths as the controller; parking the ranks in SR makes the PI the only owner of

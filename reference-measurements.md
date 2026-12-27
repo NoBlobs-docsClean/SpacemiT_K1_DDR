@@ -1,9 +1,9 @@
+# Acceptance Criteria and Reference Measurements
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: Configurations](configurations.md) | [Index](README.md#index) | [Next: Test Platform →](test-platform.md)
-
-# Acceptance Criteria and Reference Measurements
 
 Boards:
 - **8 GiB reference board:** Banana Pi BPI-F3, 8 GiB, LPDDR4X Samsung

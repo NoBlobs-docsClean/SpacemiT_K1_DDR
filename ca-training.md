@@ -1,9 +1,9 @@
+# CA Training (Engine Present, Unused by the LPDDR4X Boot)
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: Eye Training](eye-training.md) | [Index](README.md#index) | [Next: The Complete `ddr_init` Sequence →](boot-sequence.md)
-
-# CA Training (Engine Present, Unused by the LPDDR4X Boot)
 
 The LPDDR4X boot on this SoC does **not** run CA training. Vref(CA) comes from
 the init (`ddr+0x30c[31:24] = 0x9D`, MR12 = `0x5d` on the reference board).

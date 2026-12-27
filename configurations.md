@@ -1,9 +1,9 @@
+# Configurations: Byte Mode, Rank Count, Capacity, Rates, LPDDR4
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: The Complete `ddr_init` Sequence](boot-sequence.md) | [Index](README.md#index) | [Next: Acceptance Criteria and Reference Measurements →](reference-measurements.md)
-
-# Configurations: Byte Mode, Rank Count, Capacity, Rates, LPDDR4
 
 The measured hardware configurations are **LPDDR4X, 2 ranks, x8 byte-mode dies,
 8 GiB** (BPI-F3, Samsung `K4UCE3Q4AA-MGCL`) and **16 GiB** (BPI-F3, Micron

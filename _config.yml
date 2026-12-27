@@ -1,0 +1,86 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# Copyright (C) 2026 Thalles Campagnani
+
+title: SpacemiT K1 DDR — Clean-Room Specification
+description: Clean-room specification of LPDDR4/4X boot initialization on the SpacemiT K1
+url: https://noblobs-docsclean.github.io
+baseurl: "/SpacemiT_K1_DDR"
+
+remote_theme: just-the-docs/just-the-docs
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+  collections: false
+
+search_enabled: true
+heading_anchors: true
+color_scheme: light
+
+aux_links:
+  "Documentation Portal":
+    - "https://noblobs-docsclean.github.io/"
+  "GitHub Repository":
+    - "https://github.com/NoBlobs-docsClean/SpacemiT_K1_DDR"
+
+aux_links_new_tab: true
+
+footer_content: >-
+  Licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC-BY-SA-4.0</a>.
+  Clean-room specification of LPDDR4/4X boot initialization on the SpacemiT K1.
+
+# Order of the navigation menu. Titles come from the first heading of each
+# document, which must be the first line of the file. A document that is not
+# listed here appears at the end of the menu.
+defaults:
+  - scope: { path: "README.md" }
+    values: { nav_order: 0 }
+  - scope: { path: "methodology.md" }
+    values: { nav_order: 1 }
+  - scope: { path: "glossary.md" }
+    values: { nav_order: 2 }
+  - scope: { path: "system-overview.md" }
+    values: { nav_order: 3 }
+  - scope: { path: "boot-interface.md" }
+    values: { nav_order: 4 }
+  - scope: { path: "mmio-map.md" }
+    values: { nav_order: 5 }
+  - scope: { path: "clocks-and-pmu.md" }
+    values: { nav_order: 6 }
+  - scope: { path: "memory-controller.md" }
+    values: { nav_order: 7 }
+  - scope: { path: "device-init.md" }
+    values: { nav_order: 8 }
+  - scope: { path: "phy.md" }
+    values: { nav_order: 9 }
+  - scope: { path: "mode-registers.md" }
+    values: { nav_order: 10 }
+  - scope: { path: "self-refresh.md" }
+    values: { nav_order: 11 }
+  - scope: { path: "address-map.md" }
+    values: { nav_order: 12 }
+  - scope: { path: "dfc-engine.md" }
+    values: { nav_order: 13 }
+  - scope: { path: "pi-training-engine.md" }
+    values: { nav_order: 14 }
+  - scope: { path: "training-pass.md" }
+    values: { nav_order: 15 }
+  - scope: { path: "write-leveling.md" }
+    values: { nav_order: 16 }
+  - scope: { path: "read-gate.md" }
+    values: { nav_order: 17 }
+  - scope: { path: "eye-training.md" }
+    values: { nav_order: 18 }
+  - scope: { path: "ca-training.md" }
+    values: { nav_order: 19 }
+  - scope: { path: "boot-sequence.md" }
+    values: { nav_order: 20 }
+  - scope: { path: "configurations.md" }
+    values: { nav_order: 21 }
+  - scope: { path: "reference-measurements.md" }
+    values: { nav_order: 22 }
+  - scope: { path: "test-platform.md" }
+    values: { nav_order: 23 }

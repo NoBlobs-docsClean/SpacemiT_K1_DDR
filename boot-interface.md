@@ -1,9 +1,9 @@
+# Boot Interface: Contract with Mainline U-Boot SPL
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: System Overview](system-overview.md) | [Index](README.md#index) | [Next: MMIO Map and Register Index →](mmio-map.md)
-
-# Boot Interface: Contract with Mainline U-Boot SPL
 
 A DDR image for the K1 meant to be loaded by **mainline U-Boot** has to fit the
 slot that U-Boot already provides for the proprietary `ddr_fw.bin`, without any

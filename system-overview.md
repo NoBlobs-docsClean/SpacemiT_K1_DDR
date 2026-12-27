@@ -1,9 +1,9 @@
+# System Overview
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: Glossary](glossary.md) | [Index](README.md#index) | [Next: Boot Interface →](boot-interface.md)
-
-# System Overview
 
 ## DDR subsystem topology
 

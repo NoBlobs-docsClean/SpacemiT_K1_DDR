@@ -1,9 +1,9 @@
+# PHY
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
 [← Previous: Device_Init](device-init.md) | [Index](README.md#index) | [Next: Mode Registers →](mode-registers.md)
-
-# PHY
 
 Base: `phy = ddr + 0x40000`. The PHY holds:
 

@@ -1,7 +1,7 @@
+# SpacemiT K1 — LPDDR4/4X Boot Initialization (Clean-Room Reverse Engineering)
+
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
-
-# SpacemiT K1 — LPDDR4/4X Boot Initialization (Clean-Room Reverse Engineering)
 
 This directory documents a **clean-room reverse engineering of the SpacemiT K1
 SoC with respect to RAM initialization at boot**: everything that has to happen
