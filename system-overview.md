@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: Glossary](glossary.md) | [Index](README.md#index) | [Next: Boot Interface →](boot-interface.md)
-
 ## DDR subsystem topology
 
 From the point of view of the boot firmware the K1 exposes **one 32-bit memory
@@ -142,7 +140,3 @@ buffers until it returns. The boot sequence is detailed in
 - Two 2-rank x8 LPDDR4X boards (8 GiB Samsung `K4UCE3Q4AA-MGCL` and 16 GiB
   Micron `MT53E4G32D8`) were measured; 1-rank, x16 and LPDDR4 (non-X) boards
   remain untested on hardware.
-
----
-
-[← Previous: Glossary](glossary.md) | [Index](README.md#index) | [Next: Boot Interface →](boot-interface.md)

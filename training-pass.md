@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: The PI Training Engine](pi-training-engine.md) | [Index](README.md#index) | [Next: Write Leveling →](write-leveling.md)
-
 A **training pass** centres the data eye for **one** frequency point that is
 already running (`boot_pp`). The boot runs several passes, one per frequency
 point (and fp0 twice); the orchestration is in
@@ -179,7 +177,3 @@ the last read).
 - Whether a pass can safely skip SR (the engine works without it in some
   states, [self-refresh.md](self-refresh.md)) is not established; the
   boot always uses SR.
-
----
-
-[← Previous: The PI Training Engine](pi-training-engine.md) | [Index](README.md#index) | [Next: Write Leveling →](write-leveling.md)

@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: Device_Init](device-init.md) | [Index](README.md#index) | [Next: Mode Registers →](mode-registers.md)
-
 Base: `phy = ddr + 0x40000`. The PHY holds:
 
 - one 16 KiB **slice** per frequency point with the delay taps and the analog
@@ -353,7 +351,3 @@ training; the CA training would write `0x1008870 | pass`.
   `phy+0x3030 = 0x1077` (all required as listed).
 - The LPDDR4 PHY Rx ODT code and the full LPDDR4 IO set were not measured on
   hardware.
-
----
-
-[← Previous: Device_Init](device-init.md) | [Index](README.md#index) | [Next: Mode Registers →](mode-registers.md)

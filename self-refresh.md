@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: Mode Registers](mode-registers.md) | [Index](README.md#index) | [Next: Address Map and Geometry →](address-map.md)
-
 Training runs **inside** self-refresh (SR). The PI uses the same CA and DQS
 paths as the controller; parking the ranks in SR makes the PI the only owner of
 the bus and keeps CPU/AXI traffic from colliding with it.
@@ -99,7 +97,3 @@ traffic.
 - How the controller reaches the state in which STATUS stays `0x77` with
   enter/exit having no effect is not understood; the PI still worked in that
   state.
-
----
-
-[← Previous: Mode Registers](mode-registers.md) | [Index](README.md#index) | [Next: Address Map and Geometry →](address-map.md)

@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[Index](README.md#index) | [Next: Glossary →](glossary.md)
-
 ## Clean-room approach
 
 The work follows a clean-room split between two roles.
@@ -149,7 +147,3 @@ Used throughout the documents (see also the [README](README.md)):
   the boot medium's first-stage slot (`fsbl`) and booted from it into Linux.
   Only the second path exercises the full production boot; FDL is used for rapid
   iteration without touching the boot medium.
-
----
-
-[Index](README.md#index) | [Next: Glossary →](glossary.md)

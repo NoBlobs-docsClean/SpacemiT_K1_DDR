@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: Boot Interface](boot-interface.md) | [Index](README.md#index) | [Next: Clocks, PLLs and the PMU →](clocks-and-pmu.md)
-
 All registers are 32-bit, little-endian. Addresses in this file use the K1
 values (`ddr = 0xc0000000`); portable code should derive everything from the
 `ddr_base` argument (`phy = ddr + 0x40000`) and never hard-code `0xc004…` /
@@ -155,7 +153,3 @@ The TRAINING block is **global**, not per slice. Details in [phy.md](phy.md).
 - Whether the `0xf000_0000` window is always an alias of the MC or a separate
   RAM on other boards/revisions is unknown; filling the table through the
   window works in both cases ([dfc-engine.md](dfc-engine.md)).
-
----
-
-[← Previous: Boot Interface](boot-interface.md) | [Index](README.md#index) | [Next: Clocks, PLLs and the PMU →](clocks-and-pmu.md)

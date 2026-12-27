@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: Self-Refresh and MC STATUS](self-refresh.md) | [Index](README.md#index) | [Next: The Hardware DFC Engine →](dfc-engine.md)
-
 Two different things translate addresses:
 
 1. The **MC** maps its linear DRAM space onto ranks, rows, columns and banks.
@@ -216,7 +214,3 @@ so writing 4 MiB above 8 GiB hangs the controller.
 - 1 Gb density and x16 configurations were not measured on hardware. The 16 GiB
   configuration (code `0x11` per rank, ROW_18, 2 ranks) is measured on the
   Micron `MT53E4G32D8` board.
-
----
-
-[← Previous: Self-Refresh and MC STATUS](self-refresh.md) | [Index](README.md#index) | [Next: The Hardware DFC Engine →](dfc-engine.md)

@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: Eye Training](eye-training.md) | [Index](README.md#index) | [Next: The Complete `ddr_init` Sequence →](boot-sequence.md)
-
 The LPDDR4X boot on this SoC does **not** run CA training. Vref(CA) comes from
 the init (`ddr+0x30c[31:24] = 0x9D`, MR12 = `0x5d` on the reference board).
 `PI_CA0` arrives from the MC as `0x055d74ff`; the LPDDR4X pass does not write it.
@@ -86,7 +84,3 @@ PI `PROG`/`KICK` operations with the PMU SW-FC bit:
   criteria (CA_STAT bits, resulting CAPHY delays) are not measured.
 - Whether LPDDR4 boards on the K1 require CA training.
 - Meaning of the `PI_CA0` bit 27 toggling between the two frequency changes.
-
----
-
-[← Previous: Eye Training](eye-training.md) | [Index](README.md#index) | [Next: The Complete `ddr_init` Sequence →](boot-sequence.md)

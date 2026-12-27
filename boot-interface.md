@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: System Overview](system-overview.md) | [Index](README.md#index) | [Next: MMIO Map and Register Index →](mmio-map.md)
-
 A DDR image for the K1 meant to be loaded by **mainline U-Boot** has to fit the
 slot that U-Boot already provides for the proprietary `ddr_fw.bin`, without any
 change to U-Boot: same file name, same load address, same entry point, same
@@ -170,7 +168,3 @@ to report it.
   binary or an SPL/ABI change upstream; this is a software interface question,
   not something more hardware investigation can solve.
 - No measurements exist for boards with `cs_num = 1`.
-
----
-
-[← Previous: System Overview](system-overview.md) | [Index](README.md#index) | [Next: MMIO Map and Register Index →](mmio-map.md)

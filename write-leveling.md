@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: One Training Pass](training-pass.md) | [Index](README.md#index) | [Next: DQS Read Gate →](read-gate.md)
-
 ## Goal
 
 Align DQS with CK at the DRAM, for each rank and each byte. The software does
@@ -122,7 +120,3 @@ Notes:
   was not confirmed against a fixed ps reference.
 - WL behaviour on x16 dies and on DRAM vendors other than Samsung and Micron is
   not measured.
-
----
-
-[← Previous: One Training Pass](training-pass.md) | [Index](README.md#index) | [Next: DQS Read Gate →](read-gate.md)

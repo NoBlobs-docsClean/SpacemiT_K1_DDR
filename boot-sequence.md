@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: CA Training](ca-training.md) | [Index](README.md#index) | [Next: Configurations →](configurations.md)
-
 A training pass sees **one** frequency point. Deciding how many passes to run,
 in which order, and what happens between them is the job of `ddr_init`.
 
@@ -129,7 +127,3 @@ use the DRAM (the mainline SPL cannot tell, see
   MR8 reliably on a cold PHY is not explored.
 - The LPDDR4 ordering (pp3 after pp1) is derived but not measured on a
   board.
-
----
-
-[← Previous: CA Training](ca-training.md) | [Index](README.md#index) | [Next: Configurations →](configurations.md)

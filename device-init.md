@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: Memory Controller](memory-controller.md) | [Index](README.md#index) | [Next: PHY →](phy.md)
-
 Device_Init brings the controller, the PHY analog and the DRAM dies up **at
 frequency point 0** (≈1200 MT/s). It runs once before the first training pass,
 and once more after the MC reset required by x8 byte-mode dies
@@ -294,7 +292,3 @@ here ([configurations.md](configurations.md)).
   for MR12, MR14 (direct) and RL/WL (`+0x300`).
 - No completion indication exists for ZQCAL or MR writes; the waits are
   JEDEC-based.
-
----
-
-[← Previous: Memory Controller](memory-controller.md) | [Index](README.md#index) | [Next: PHY →](phy.md)

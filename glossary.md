@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: Methodology](methodology.md) | [Index](README.md#index) | [Next: System Overview →](system-overview.md)
-
 | Term | Meaning |
 |---|---|
 | **APMU / PMU** | Application power-management unit at `0xd4282800`. Holds the DDR PLLs, clock mux, frequency-change kicks and the MC/PHY reset. Called `pmu` in these documents. |
@@ -53,7 +51,3 @@
 | **`ddr_fw.bin`** | The DDR firmware image that mainline U-Boot embeds in the SPL image and calls. |
 | **TPKS** | The BootROM's image-signature verification (name as printed by the BootROM). |
 | **P1** | SpacemiT P1 PMIC on I2C bus 8, address `0x41`. |
-
----
-
-[← Previous: Methodology](methodology.md) | [Index](README.md#index) | [Next: System Overview →](system-overview.md)

@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: Clocks, PLLs and the PMU](clocks-and-pmu.md) | [Index](README.md#index) | [Next: Device_Init →](device-init.md)
-
 Base: `ddr = 0xc0000000`. The MC does **not** compute delays. For the boot it
 is a set of command ports plus configuration storage:
 
@@ -178,7 +176,3 @@ Values are in [device-init.md](device-init.md).
 - STATUS bits 1/5 are only inferred to be CKE/active; bits 3 and 7 and above
   are not characterised.
 - Reset values of the MC registers are not established; write complete words.
-
----
-
-[← Previous: Clocks, PLLs and the PMU](clocks-and-pmu.md) | [Index](README.md#index) | [Next: Device_Init →](device-init.md)

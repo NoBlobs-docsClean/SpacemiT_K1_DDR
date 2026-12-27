@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: Write Leveling](write-leveling.md) | [Index](README.md#index) | [Next: Eye Training →](eye-training.md)
-
 ## Goal
 
 Find, per byte and per rank, the window during which the PHY opens the DQS
@@ -154,7 +152,3 @@ until its fields are understood.
   meaning is not established.
 - No example of a genuine RGATE timeout after a real command; the detection
   logic above covers it by construction, not by observation.
-
----
-
-[← Previous: Write Leveling](write-leveling.md) | [Index](README.md#index) | [Next: Eye Training →](eye-training.md)

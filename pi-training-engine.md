@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: The Hardware DFC Engine](dfc-engine.md) | [Index](README.md#index) | [Next: One Training Pass →](training-pass.md)
-
 The PI is a training sequencer inside the MC. It performs write leveling, DQS
 gate search, read and write eye centring (and CA training) on command, and
 writes its results into the PHY: delay taps into the per-byte blocks and margins
@@ -211,7 +209,3 @@ overwrites it with `0x5070` in the active bank at the start of the read stage.
   them at the start of every pass sidesteps the question.
 - A real RGATE timeout after an actual command has never been observed on the
   tested boards (the operation always completed within 34 µs).
-
----
-
-[← Previous: The Hardware DFC Engine](dfc-engine.md) | [Index](README.md#index) | [Next: One Training Pass →](training-pass.md)

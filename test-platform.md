@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: Acceptance Criteria and Reference Measurements](reference-measurements.md) | [Index](README.md#index)
-
 This file describes the hardware facts behind the experimental setup used to
 discover everything else: how images reach the SoC, how the board can be reset
 by software, where the BootROM looks for the first stage, and how the real DRAM
@@ -231,7 +229,3 @@ and performance. Results are in
   differently.
 - The PMIC register map is taken from the public P1 description; only the bits
   above were exercised.
-
----
-
-[← Previous: Acceptance Criteria and Reference Measurements](reference-measurements.md) | [Index](README.md#index)

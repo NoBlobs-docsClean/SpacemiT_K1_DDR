@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: The Complete `ddr_init` Sequence](boot-sequence.md) | [Index](README.md#index) | [Next: Acceptance Criteria and Reference Measurements →](reference-measurements.md)
-
 The measured hardware configurations are **LPDDR4X, 2 ranks, x8 byte-mode dies,
 8 GiB** (BPI-F3, Samsung `K4UCE3Q4AA-MGCL`) and **16 GiB** (BPI-F3, Micron
 `MT53E4G32D8`). Final rates measured on both boards: **1066, 1200, 1333, 2400
@@ -279,7 +277,3 @@ of boards.
 | 16 GiB (x8 16 Gb dies): meaning of bit 7 in the MR21 command (`0x13020095`) | Meaning of MR21 bit 7 | Size code `0x11`, ROW_18, MR5/MR8, MR21 insertion in both DFC flows, and all four training passes are confirmed on the 16 GiB Micron board; only the semantics of bit 7 in the MR21 command (`0x80 \| 21`) remain open |
 | DRAM vendors other than Samsung and Micron, including the Hynix x8 CA-ODT variant | Vendor-specific IO tuning | Both the 8 GiB Samsung (`K4UCE3Q4AA-MGCL`) and 16 GiB Micron (`MT53E4G32D8`) boards are characterised end to end and share the standard LPDDR4X IO settings (with 60–120 Ω Tx ODT safe on both at 2666 MT/s). The Hynix CA-ODT SKU and other vendors remain untested on hardware |
 | A SKU that needs a different Tx ODT or the Hynix CA ODT cannot be identified through the current ABI | One binary for all boards | Needs an SPL change or a dedicated binary per SKU ([boot-interface.md](boot-interface.md)) |
-
----
-
-[← Previous: The Complete `ddr_init` Sequence](boot-sequence.md) | [Index](README.md#index) | [Next: Acceptance Criteria and Reference Measurements →](reference-measurements.md)

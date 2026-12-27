@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: Configurations](configurations.md) | [Index](README.md#index) | [Next: Test Platform →](test-platform.md)
-
 Boards:
 - **8 GiB reference board:** Banana Pi BPI-F3, 8 GiB, LPDDR4X Samsung
   `K4UCE3Q4AA-MGCL`, 2 ranks, x8 dies (8 Gb per die).
@@ -493,7 +491,3 @@ sweeping CS1 at those addresses gives WL windows within ±1 code of CS0 on the
   Samsung and 16 GiB Micron 2-rank x8 LPDDR4X SKUs are fully measured.
 - Margins are only compared between runs; their absolute unit is unknown.
 - No temperature or voltage variation was characterised.
-
----
-
-[← Previous: Configurations](configurations.md) | [Index](README.md#index) | [Next: Test Platform →](test-platform.md)

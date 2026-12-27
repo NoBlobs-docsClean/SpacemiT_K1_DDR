@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: Address Map and Geometry](address-map.md) | [Index](README.md#index) | [Next: The PI Training Engine →](pi-training-engine.md)
-
 The K1 has two ways of changing the DDR clock:
 
 | Mechanism | Kick | Used for |
@@ -361,7 +359,3 @@ Right before the kick and on timeout: STATUS, CTL0, MISC, `ddr+0x148`,
   and whether gaps between regions matter.
 - The one-rank variant of the flows is not measured on hardware; the 16 GiB
   variant (with MR21 inserted) is confirmed on the 16 GiB Micron board.
-
----
-
-[← Previous: Address Map and Geometry](address-map.md) | [Index](README.md#index) | [Next: The PI Training Engine →](pi-training-engine.md)

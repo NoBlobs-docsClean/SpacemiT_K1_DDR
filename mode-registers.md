@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: PHY](phy.md) | [Index](README.md#index) | [Next: Self-Refresh and MC STATUS →](self-refresh.md)
-
 The MC exposes the DRAM mode registers through the CA_CMD command port
 (`ddr+0x24`) and the MR_DATA result register (`ddr+0x370`). Command-word layout
 is described in [memory-controller.md](memory-controller.md).
@@ -228,7 +226,3 @@ available to measure a correct seed.
   trains cleanly with `0x13020095`, but the bit's internal semantics remain
   unknown.
 - LPDDR4 MR14 range and seed.
-
----
-
-[← Previous: PHY](phy.md) | [Index](README.md#index) | [Next: Self-Refresh and MC STATUS →](self-refresh.md)

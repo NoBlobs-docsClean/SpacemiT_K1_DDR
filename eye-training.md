@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: DQS Read Gate](read-gate.md) | [Index](README.md#index) | [Next: CA Training →](ca-training.md)
-
 Both eye-training stages follow the same pattern:
 
 1. for each of 16 Vref steps, set the Vref and run the PI operation on every
@@ -369,7 +367,3 @@ the window either way.
   window narrows to ≤10 codes (observed at 2400/2666 MT/s on the 16 GiB board
   and at 2666 MT/s on the 8 GiB board): software sweeps must **centre each lane
   in its own window** after choosing the Vref from the common window.
-
----
-
-[← Previous: DQS Read Gate](read-gate.md) | [Index](README.md#index) | [Next: CA Training →](ca-training.md)

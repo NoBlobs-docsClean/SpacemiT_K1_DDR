@@ -3,8 +3,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 <!-- Copyright (C) 2026 Thalles Campagnani -->
 
-[← Previous: MMIO Map and Register Index](mmio-map.md) | [Index](README.md#index) | [Next: Memory Controller →](memory-controller.md)
-
 The DDR clock is the responsibility of the DDR image. The mainline SPL does not
 program any DDR PLL; it only copies the image to SRAM and calls it. All registers below are
 in the APMU, `pmu = 0xd4282800`.
@@ -296,7 +294,3 @@ fp1 does not change, which validates the meter; fp0 and fp2 drop ≈7 % with the
   `0xa0610c00`).
 - Whether the interrupt-status bits of `pmu+0xa0` are write-1-to-clear (not
   needed by the boot).
-
----
-
-[← Previous: MMIO Map and Register Index](mmio-map.md) | [Index](README.md#index) | [Next: Memory Controller →](memory-controller.md)
